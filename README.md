@@ -1,0 +1,1 @@
+# stalcraft-scanner-v4
